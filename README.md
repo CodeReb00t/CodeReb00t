@@ -6,7 +6,7 @@ I'm a passionate Full-Stack Developer and Cloud Enthusiast currently pursuing my
 
 ## 🚀 Projects
 
-### 🧠 [Shedly – Agile Project Management Platform](https://main.dbadtie57oyg2.amplifyapp.com/)
+### 🧠 [AgileFlow – Agile Project Management Platform](https://main.dbadtie57oyg2.amplifyapp.com/)
 A cloud-native dashboard for agile teams to manage workflows, track tasks, and collaborate in real-time.
 
 - 🔧 Built with: `Next.js`, `Tailwind CSS`, `Redux Toolkit`, `Node.js`, `Prisma`, `PostgreSQL`
