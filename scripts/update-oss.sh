@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # Rewrites the rows of the table between <!-- OSS:START --> and <!-- OSS:END -->
 # with my merged pull requests to repositories I don't own, newest first.
+# OSS_EXCLUDE lists other owners to leave out, separated by spaces.
 # The comment line and the table's header row inside the markers are kept.
 set -euo pipefail
 
 user="${OSS_USER:-CodeReb00t}"
+exclude="${OSS_EXCLUDE:-AineshSridhar}"
 readme="${1:-README.md}"
 JQ="${JQ:-jq}"
 
@@ -15,10 +17,11 @@ grep -q '<!-- OSS:START -->' "$readme" && grep -q '<!-- OSS:END -->' "$readme" |
 
 rows=$(gh search prs --author "$user" --merged --limit 100 \
   --json repository,number,title,url,closedAt |
-  "$JQ" -r --arg owner "$user/" '
-    map(select(.repository.nameWithOwner | ascii_downcase | startswith($owner | ascii_downcase) | not))
+  "$JQ" -r --arg skip "$user $exclude" '
+    ($skip | ascii_downcase | split(" ") | map(select(. != ""))) as $skip
+    | map(select((.repository.nameWithOwner | ascii_downcase | split("/")[0]) as $o | $skip | index($o) | not))
     | sort_by(.closedAt) | reverse | .[]
-    | "| [\(.repository.nameWithOwner)](https://github.com/\(.repository.nameWithOwner)) | [#\(.number)](\(.url)) \(.title | gsub("\\|"; "\\|")) | ✅ merged |"')
+    | "| [\(.repository.nameWithOwner)](https://github.com/\(.repository.nameWithOwner)) | [#\(.number)](\(.url)) \(.title | gsub("\\|"; "\\|")) | Merged |"')
 
 # An empty result is far more likely an API hiccup than every PR vanishing.
 if [ -z "$rows" ]; then

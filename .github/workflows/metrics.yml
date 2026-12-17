@@ -6,10 +6,11 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    # metrics.svg is committed with METRICS_TOKEN (a PAT), which would trigger
+    # The SVGs are committed with METRICS_TOKEN (a PAT), which would trigger
     # this workflow again. Ignoring it stops that loop.
     paths-ignore:
       - metrics.svg
+      - metrics.achievements.svg
 
 permissions:
   contents: write
@@ -51,3 +52,17 @@ jobs:
 
           plugin_habits: yes
           plugin_habits_charts: yes
+
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.achievements.svg
+          committer_branch: main
+          committer_message: "chore: update achievements"
+          template: classic
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: B
+          plugin_achievements_limit: 8
