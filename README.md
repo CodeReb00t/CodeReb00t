@@ -1,13 +1,14 @@
-# Devansh Kumar Gupta
+<div align="center">
 
-Full-stack engineer. Go, TypeScript, Java.
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+full-stack+engineer;%24+stack+%E2%86%92+Go+%C2%B7+TypeScript+%C2%B7+Java;%24+shipping+%E2%86%92+OperonStudio+%2B+DevArena;%24+oss+%E2%86%92+merged+into+rustdesk" alt="Devansh Kumar Gupta">
 
-[![operonstudio.tech](https://img.shields.io/badge/operonstudio.tech-1a1b27?style=flat-square)](https://operonstudio.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b27?style=flat-square&logo=linkedin&logoColor=7AA2F7)](https://www.linkedin.com/in/devansh-kumar-gupta)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1a1b27?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-self-eight-7638b4wr97.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight-1a1b27?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/CodeReb00t)
+[![operonstudio.tech](https://img.shields.io/badge/operonstudio.tech-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7)](https://operonstudio.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7)](https://www.linkedin.com/in/devansh-kumar-gupta)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight-1a1b27?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/CodeReb00t)
 
-## Open source
+</div>
+
+## ⚡ Open source
 
 <a href="https://github.com/rustdesk/rustdesk"><img width="420" src="https://socialify.git.ci/rustdesk/rustdesk/image?theme=Dark&name=1&owner=1&stargazers=1&forks=1&language=1&pattern=Solid" alt="rustdesk/rustdesk"></a>
 
@@ -18,28 +19,22 @@ Full-stack engineer. Go, TypeScript, Java.
 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | [#17681](https://github.com/rustdesk/rustdesk/pull/17681) fix(linux): replay the release of every modifier held on the raw key path | Merged |
 <!-- OSS:END -->
 
-## Building
+## 🚀 Building
 
-### [OperonStudio](https://operonstudio.tech)
-
-![Compose](https://img.shields.io/badge/Compose-1a1b27?style=flat-square)
-![Analytics](https://img.shields.io/badge/Analytics-1a1b27?style=flat-square)
-![Codeblocks](https://img.shields.io/badge/Codeblocks-1a1b27?style=flat-square)
+**[OperonStudio](https://operonstudio.tech)** &nbsp;
+![live](https://img.shields.io/badge/public_beta-live-9ECE6A?style=flat-square&labelColor=1a1b27)
 ![Go](https://img.shields.io/badge/4_Go_services-1a1b27?style=flat-square&logo=go&logoColor=00ADD8)
 ![npm](https://img.shields.io/badge/5_npm_packages-1a1b27?style=flat-square&logo=npm&logoColor=CB3837)
 ![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-1a1b27?style=flat-square&logo=mongodb&logoColor=47A248)
-![Public beta](https://img.shields.io/badge/public_beta-live-9ECE6A?style=flat-square&labelColor=1a1b27)
 
-### DevArena
-
-![Open-sourcing soon](https://img.shields.io/badge/open--sourcing-soon-BB9AF7?style=flat-square&labelColor=1a1b27)
-![Android](https://img.shields.io/badge/Android-1a1b27?style=flat-square&logo=android&logoColor=3DDC84)
+**DevArena** &nbsp;
+![soon](https://img.shields.io/badge/open--sourcing-soon-BB9AF7?style=flat-square&labelColor=1a1b27)
 ![React Native](https://img.shields.io/badge/React_Native-1a1b27?style=flat-square&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-1a1b27?style=flat-square&logo=springboot&logoColor=6DB33F)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b27?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![Tests](https://img.shields.io/badge/47_tests-Testcontainers-7AA2F7?style=flat-square&labelColor=1a1b27)
 
-## Projects
+## 📦 Projects
 
 <a href="https://github.com/CodeReb00t/dbackend"><img width="32%" src="https://socialify.git.ci/CodeReb00t/dbackend/image?theme=Dark&name=1&language=1&stargazers=1&pattern=Solid" alt="dbackend"></a>
 <a href="https://github.com/CodeReb00t/AgileFlow"><img width="32%" src="https://socialify.git.ci/CodeReb00t/AgileFlow/image?theme=Dark&name=1&language=1&stargazers=1&pattern=Solid" alt="AgileFlow"></a>
@@ -47,17 +42,18 @@ Full-stack engineer. Go, TypeScript, Java.
 
 [![dbackend downloads](https://img.shields.io/npm/dw/dbackend?style=flat-square&label=dbackend%20weekly%20downloads&labelColor=1a1b27&color=CB3837&logo=npm)](https://www.npmjs.com/package/dbackend)
 
-## Stack
+## 🛠 Stack
 
 <img src="https://skillicons.dev/icons?i=go,ts,java,react,nextjs,spring,nodejs&theme=dark" alt="Go, TypeScript, Java, React, Next.js, Spring, Node.js"><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,kubernetes,nginx,aws,githubactions&theme=dark" alt="PostgreSQL, MongoDB, Docker, Kubernetes, Nginx, AWS, GitHub Actions">
 
-## Stats
+## 📊 Live stats
 
-<img src="metrics.svg" alt="GitHub metrics">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeReb00t&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs,prs,issues&include_all_commits=false&count_private=true&bg_color=1a1b27" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeReb00t&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&langs_count=6&bg_color=1a1b27" alt="Top languages">
 
+<img width="49%" src="https://streak-stats.demolab.com/?user=CodeReb00t&theme=tokyonight&hide_border=true&background=1a1b27" alt="Contribution streak">
 <a href="https://leetcode.com/CodeReb00t"><img width="49%" src="https://leetcard.jacoblin.cool/CodeReb00t?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode"></a>
-<img width="49%" src="metrics.achievements.svg" alt="GitHub achievements">
 
 ![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-1a1b27?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 ![ISRO URSC](https://img.shields.io/badge/ISRO_URSC_Robotics-top_10_of_50%2B-7AA2F7?style=flat-square&labelColor=1a1b27)
