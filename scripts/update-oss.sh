@@ -6,7 +6,7 @@
 set -euo pipefail
 
 user="${OSS_USER:-CodeReb00t}"
-exclude="${OSS_EXCLUDE:-AineshSridhar}"
+exclude="${OSS_EXCLUDE:-AineshSridhar OperonStudio}"
 readme="${1:-README.md}"
 JQ="${JQ:-jq}"
 
